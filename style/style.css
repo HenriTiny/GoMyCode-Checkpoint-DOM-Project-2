@@ -1,0 +1,47 @@
+/**
+ *
+ * Center the container and style elements
+ *
+**/
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f5f5f5;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	margin: 0;
+}
+
+.container {
+	text-align: center;
+}
+
+h1 {
+	color: #333;
+	margin-bottom: 20px;
+}
+
+#color-box {
+	width: 400px;
+	height: 400px;
+	background-color: #fff;
+	margin: 0 auto 20px;
+	border-radius: 8px;
+	transition: background-color 0.3s ease;
+}
+
+#change-color-btn {
+	background-color: #2e64cc;
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	font-size: 16px;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background-color 0.3s;
+}
+
+#change-color-btn:hover {
+	background-color: #27ae60;
+}
